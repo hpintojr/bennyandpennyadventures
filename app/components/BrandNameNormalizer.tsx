@@ -6,8 +6,9 @@ import { usePathname } from "next/navigation";
 const replacements: Array<[RegExp, string]> = [
   [/Benny\s*&\s*Penny[’']s\s+Adventures/g, "Benny & Penny Adventures"],
   [/Benny\s*&\s*Penny[’']s/g, "Benny & Penny"],
-  [/Benny\s+and\s+Penny[’']s\s+Adventures/g, "Benny and Penny Adventures"],
-  [/Benny\s+and\s+Penny[’']s/g, "Benny and Penny"]
+  [/Benny\s+and\s+Penny[’']s\s+Adventures/g, "Benny & Penny Adventures"],
+  [/Benny\s+and\s+Penny\s+Adventures/g, "Benny & Penny Adventures"],
+  [/Benny\s+and\s+Penny[’']s/g, "Benny & Penny"]
 ];
 
 function normalize(value: string) {

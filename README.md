@@ -1,6 +1,6 @@
-# Benny & Penny's Adventures Website
+# Benny & Penny Adventures Website
 
-Production website and customer portal for **Benny & Penny's Adventures**, a children's medical book series and digital-product business.
+Production website and customer portal for **Benny & Penny Adventures**, a children's medical book series and digital-product business.
 
 The site is built with **Next.js App Router**, **Payload CMS**, **Neon Postgres**, **Stripe Checkout**, **Cloudflare R2 signed digital delivery**, and transactional email support.
 
@@ -310,11 +310,11 @@ Start there for current project state:
 ```txt
 CLAUDE.md
 01 Daily Logs/[C] 2026-06-15.md
-02 Projects/Benny & Penny's Adventures/Benny & Penny's Adventures Overview.md
-02 Projects/Benny & Penny's Adventures/[C] Backlog & Launch Checklist.md
-02 Projects/Benny & Penny's Adventures/[C] Site Assessment 2026-06-15.md
-02 Projects/Benny & Penny's Adventures/[C] Portal and Digital Delivery Implementation Notes.md
-02 Projects/Benny & Penny's Adventures/[C] Promotions, Gifting & Access Grants Plan.md
+02 Projects/Benny & Penny Adventures/Benny & Penny Adventures Overview.md
+02 Projects/Benny & Penny Adventures/[C] Backlog & Launch Checklist.md
+02 Projects/Benny & Penny Adventures/[C] Site Assessment 2026-06-15.md
+02 Projects/Benny & Penny Adventures/[C] Portal and Digital Delivery Implementation Notes.md
+02 Projects/Benny & Penny Adventures/[C] Promotions, Gifting & Access Grants Plan.md
 ```
 
 ## Common working commands

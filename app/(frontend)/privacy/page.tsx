@@ -3,7 +3,7 @@ import SiteShell from "../../components/SiteShell";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy Policy for Benny & Penny's Adventures."
+  description: "Privacy Policy for Benny & Penny Adventures."
 };
 
 const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@bennyandpenny.com";
@@ -16,7 +16,7 @@ export default function PrivacyPage() {
         <h1 className="mt-3 font-serif text-4xl font-semibold text-teal">Privacy Policy</h1>
 
         <p className="mt-4 text-ink">
-          Benny &amp; Penny&rsquo;s Adventures respects your privacy. This Privacy Policy explains how we collect, use, and protect information when you visit our website, contact us, join our email list, or purchase digital, audio, or print products from us.
+          Benny &amp; Penny Adventures respects your privacy. This Privacy Policy explains how we collect, use, and protect information when you visit our website, contact us, join our email list, or purchase digital, audio, or print products from us.
         </p>
 
         <div className="mt-5 rounded-3xl border border-tan bg-green p-5 text-sm text-ink">
@@ -66,7 +66,7 @@ export default function PrivacyPage() {
 
         <h2 className="mt-8 font-serif text-2xl text-teal">SMS/Text Message Opt-In</h2>
         <p className="mt-2 text-ink">
-          If you choose to opt in to SMS messages, Benny &amp; Penny&rsquo;s Adventures may send text messages about your inquiry, orders, downloads, support, and related updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out and HELP for help. Consent to receive SMS messages is not a condition of purchase. See our <a className="font-extrabold text-coral" href="/sms-terms">Messaging Terms</a>.
+          If you choose to opt in to SMS messages, Benny &amp; Penny Adventures may send text messages about your inquiry, orders, downloads, support, and related updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out and HELP for help. Consent to receive SMS messages is not a condition of purchase. See our <a className="font-extrabold text-coral" href="/sms-terms">Messaging Terms</a>.
         </p>
         <p className="mt-3 text-ink">
           We do not sell your personal information. We do not share mobile opt-in data or SMS consent with third parties for their own marketing purposes.
@@ -74,7 +74,7 @@ export default function PrivacyPage() {
 
         <h2 className="mt-8 font-serif text-2xl text-teal">Newsletter and Email List</h2>
         <p className="mt-2 text-ink">
-          If you join our email list, we may send you updates about Benny &amp; Penny&rsquo;s Adventures, new books, resources, printables, and related announcements. You can unsubscribe from marketing emails at any time using the unsubscribe link in those emails or by contacting us. Marketing emails should include a valid postal address and a clear unsubscribe method.
+          If you join our email list, we may send you updates about Benny &amp; Penny Adventures, new books, resources, printables, and related announcements. You can unsubscribe from marketing emails at any time using the unsubscribe link in those emails or by contacting us. Marketing emails should include a valid postal address and a clear unsubscribe method.
         </p>
 
         <h2 className="mt-8 font-serif text-2xl text-teal">Payments</h2>

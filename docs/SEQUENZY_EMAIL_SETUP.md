@@ -8,7 +8,7 @@ Email provider for Benny & Penny (replaces Mailjet). Uses Sequenzy's transaction
 ```
 SEQUENZY_API_KEY=seq_user_...          # from Sequenzy → Settings → API Keys (keep secret)
 SEQUENZY_FROM_EMAIL=hello@bennyandpennyadventures.com
-SEQUENZY_FROM_NAME=Benny & Penny's Adventures
+SEQUENZY_FROM_NAME=Benny & Penny Adventures
 # SEQUENZY_API_URL is optional; defaults to https://api.sequenzy.com/api/v1
 ```
 

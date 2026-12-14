@@ -3,7 +3,7 @@ import SiteShell from "../../../components/SiteShell";
 
 export const metadata: Metadata = {
   title: "California Privacy Notice",
-  description: "California privacy notice for Benny & Penny's Adventures."
+  description: "California privacy notice for Benny & Penny Adventures."
 };
 
 const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@bennyandpenny.com";
@@ -49,7 +49,7 @@ export default function CaliforniaPrivacyNoticePage() {
         <h1 className="mt-3 font-serif text-4xl font-semibold text-teal">California Privacy Notice</h1>
 
         <p className="mt-4 text-ink">
-          This California Privacy Notice supplements our <a className="font-extrabold text-coral" href="/privacy">Privacy Policy</a>. It is intended to describe how Benny &amp; Penny&rsquo;s Adventures handles personal information for California residents. Some California privacy rights apply only when a business is legally subject to the CCPA/CPRA thresholds, but we provide request options to help users control their information.
+          This California Privacy Notice supplements our <a className="font-extrabold text-coral" href="/privacy">Privacy Policy</a>. It is intended to describe how Benny &amp; Penny Adventures handles personal information for California residents. Some California privacy rights apply only when a business is legally subject to the CCPA/CPRA thresholds, but we provide request options to help users control their information.
         </p>
 
         <h2 className="mt-8 font-serif text-2xl text-teal">Categories of Personal Information</h2>
