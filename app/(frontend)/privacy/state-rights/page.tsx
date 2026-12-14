@@ -3,7 +3,7 @@ import SiteShell from "../../../components/SiteShell";
 
 export const metadata: Metadata = {
   title: "State Privacy Rights",
-  description: "State privacy rights notice for Benny & Penny's Adventures."
+  description: "State privacy rights notice for Benny & Penny Adventures."
 };
 
 const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@bennyandpenny.com";

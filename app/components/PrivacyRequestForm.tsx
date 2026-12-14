@@ -135,7 +135,7 @@ export default function PrivacyRequestForm() {
       <label className="mt-5 flex gap-3 rounded-2xl border border-tan bg-green/70 p-4 text-sm font-bold leading-relaxed text-ink">
         <input className="mt-1 h-4 w-4 shrink-0" name="contactConsent" required type="checkbox" />
         <span>
-          I confirm this is a genuine privacy request and agree that Benny &amp; Penny&apos;s Adventures may contact me using the information provided to verify and process this request.
+          I confirm this is a genuine privacy request and agree that Benny &amp; Penny Adventures may contact me using the information provided to verify and process this request.
         </span>
       </label>
 

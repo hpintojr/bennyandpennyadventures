@@ -4,7 +4,7 @@ import SiteShell from "../../../components/SiteShell";
 
 export const metadata: Metadata = {
   title: "Privacy Requests",
-  description: "Submit privacy, opt-out, and Do Not Sell or Share requests for Benny & Penny's Adventures."
+  description: "Submit privacy, opt-out, and Do Not Sell or Share requests for Benny & Penny Adventures."
 };
 
 const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@bennyandpenny.com";
@@ -23,7 +23,7 @@ export default function PrivacyRequestsPage() {
         <div className="mt-6 rounded-3xl border border-tan bg-green p-6">
           <h2 className="font-serif text-2xl text-teal">Current Sale/Sharing Status</h2>
           <p className="mt-2 text-ink">
-            Benny &amp; Penny&rsquo;s Adventures does not sell personal information. We do not share personal information for cross-context behavioral advertising unless a future advertising tool is added and our policy is updated. We do not share mobile opt-in data or SMS consent with third parties for their own marketing purposes.
+            Benny &amp; Penny Adventures does not sell personal information. We do not share personal information for cross-context behavioral advertising unless a future advertising tool is added and our policy is updated. We do not share mobile opt-in data or SMS consent with third parties for their own marketing purposes.
           </p>
         </div>
 

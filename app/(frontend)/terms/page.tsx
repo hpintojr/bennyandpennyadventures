@@ -3,7 +3,7 @@ import SiteShell from "../../components/SiteShell";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: "Terms of Use for Benny & Penny's Adventures."
+  description: "Terms of Use for Benny & Penny Adventures."
 };
 
 const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@bennyandpenny.com";
@@ -16,7 +16,7 @@ export default function TermsPage() {
         <h1 className="mt-3 font-serif text-4xl font-semibold text-teal">Terms of Use</h1>
 
         <p className="mt-4 text-ink">
-          These Terms describe use of the Benny &amp; Penny&rsquo;s Adventures website and related books, downloads, audio products, print products, forms, messages, and resources.
+          These Terms describe use of the Benny &amp; Penny Adventures website and related books, downloads, audio products, print products, forms, messages, and resources.
         </p>
 
         <h2 className="mt-8 font-serif text-2xl text-teal">Adult Website Use</h2>
@@ -47,7 +47,7 @@ export default function TermsPage() {
           If you join our email list, you may receive updates, book announcements, printables, and related resources. You may unsubscribe from marketing emails at any time. Marketing emails should include a valid postal address and a clear unsubscribe method. Contact forms should be used only for genuine inquiries.
         </p>
         <p className="mt-3 text-ink">
-          If you opt in to SMS messages, you agree to receive text messages from Benny &amp; Penny&rsquo;s Adventures about your inquiry, orders, downloads, support, and related updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out and HELP for help. Consent to receive SMS messages is not a condition of purchase. Full messaging terms are available at <a className="font-extrabold text-coral" href="/sms-terms">Messaging Terms</a>.
+          If you opt in to SMS messages, you agree to receive text messages from Benny &amp; Penny Adventures about your inquiry, orders, downloads, support, and related updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out and HELP for help. Consent to receive SMS messages is not a condition of purchase. Full messaging terms are available at <a className="font-extrabold text-coral" href="/sms-terms">Messaging Terms</a>.
         </p>
 
         <h2 className="mt-8 font-serif text-2xl text-teal">Privacy and State Rights</h2>
@@ -57,7 +57,7 @@ export default function TermsPage() {
 
         <h2 className="mt-8 font-serif text-2xl text-teal">Intellectual Property</h2>
         <p className="mt-2 text-ink">
-          Website content, books, illustrations, characters, downloads, branding, and related materials belong to Benny &amp; Penny&rsquo;s Adventures or its creators unless otherwise stated. Please do not copy, resell, redistribute, upload, or publicly share paid products or private download links without permission.
+          Website content, books, illustrations, characters, downloads, branding, and related materials belong to Benny &amp; Penny Adventures or its creators unless otherwise stated. Please do not copy, resell, redistribute, upload, or publicly share paid products or private download links without permission.
         </p>
 
         <h2 className="mt-8 font-serif text-2xl text-teal">Third-Party Services</h2>

@@ -36,7 +36,7 @@ type InvoiceOrder = {
 
 // Company details — the ONLY place the business address is shown for now.
 const COMPANY = {
-  name: "Benny & Penny's Adventures",
+  name: "Benny & Penny Adventures",
   tagline: "Medical books for brave little hearts",
   lines: ["231 E Alessandro Blvd", "Ste A-208", "Riverside, CA 92508", "United States"],
   email: "hello@bennyandpennyadventures.com",

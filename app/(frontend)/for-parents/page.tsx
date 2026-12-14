@@ -87,7 +87,7 @@ const parentPrinciples = [
 
 const parentGuides: ParentGuide[] = [
   {
-    title: "Benny & Penny’s Home Infusion Day",
+    title: "Benny & Penny Home Infusion Day",
     topic: "Home infusions",
     status: "Cover-ready",
     guideTitle: "Helping Your Child Feel Safe During Home Infusion",
@@ -109,7 +109,7 @@ const parentGuides: ParentGuide[] = [
     ]
   },
   {
-    title: "Benny & Penny’s Port Access Adventure",
+    title: "Benny & Penny Port Access Adventure",
     topic: "Access ports",
     status: "Cover-ready",
     guideTitle: "Preparing Your Child for Port Access",
@@ -130,7 +130,7 @@ const parentGuides: ParentGuide[] = [
     ]
   },
   {
-    title: "Benny & Penny’s PICC Line Adventure",
+    title: "Benny & Penny PICC Line Adventure",
     topic: "PICC lines",
     status: "Cover-ready",
     guideTitle: "Helping Your Child Understand a PICC Line",
@@ -152,7 +152,7 @@ const parentGuides: ParentGuide[] = [
     ]
   },
   {
-    title: "Benny & Penny’s Subcutaneous Infusion Adventure",
+    title: "Benny & Penny Subcutaneous Infusion Adventure",
     topic: "Subcutaneous infusion",
     status: "Cover-ready",
     guideTitle: "Explaining Subcutaneous Infusions in Kid-Friendly Words",
@@ -174,7 +174,7 @@ const parentGuides: ParentGuide[] = [
     ]
   },
   {
-    title: "Benny & Penny’s Special Line Adventure",
+    title: "Benny & Penny Special Line Adventure",
     topic: "Central and special lines",
     status: "Coming soon",
     guideTitle: "Understanding Central Lines and Special IV Lines",
@@ -196,7 +196,7 @@ const parentGuides: ParentGuide[] = [
     ]
   },
   {
-    title: "Benny & Penny’s Lab Draw Adventure",
+    title: "Benny & Penny Lab Draw Adventure",
     topic: "Lab draws",
     status: "Coming soon",
     guideTitle: "Helping Your Child Cope With Blood Draws",
@@ -219,7 +219,7 @@ const parentGuides: ParentGuide[] = [
     ]
   },
   {
-    title: "Benny & Penny’s MRI Adventure",
+    title: "Benny & Penny MRI Adventure",
     topic: "MRI scans",
     status: "Coming soon",
     guideTitle: "Preparing Your Child for an MRI Scan",
@@ -241,7 +241,7 @@ const parentGuides: ParentGuide[] = [
     ]
   },
   {
-    title: "Benny & Penny’s Hospital Sleepover",
+    title: "Benny & Penny Hospital Sleepover",
     topic: "Hospital stays",
     status: "Coming soon",
     guideTitle: "Helping Your Child Through a Hospital Stay",
@@ -263,7 +263,7 @@ const parentGuides: ParentGuide[] = [
     ]
   },
   {
-    title: "Benny & Penny’s Ambulance Adventure",
+    title: "Benny & Penny Ambulance Adventure",
     topic: "Ambulance rides",
     status: "Coming soon",
     guideTitle: "Preparing for Emergency Transport and Ambulance Rides",
@@ -284,7 +284,7 @@ const parentGuides: ParentGuide[] = [
     ]
   },
   {
-    title: "Benny & Penny’s Surgery Day",
+    title: "Benny & Penny Surgery Day",
     topic: "Surgery day",
     status: "Coming soon",
     guideTitle: "Talking to Your Child About Surgery Day",
